@@ -1,0 +1,25 @@
+topic - map 
+(api fetch,show on ui by mappinng)
+
+filter
+reduce
+foreach
+arrow function
+memoisation
+rest operator
+spread operator
+promise
+async await
+usestate and useeffect 
+form handling with validation with post api call(daily)(check on mongodb compass)
+custom hook
+
+
+theory
+virtual dom
+jsx 
+advantage of react
+and features of react
+usememo and usecall
+higher order component(react)
+redux
